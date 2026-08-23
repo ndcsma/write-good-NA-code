@@ -1,7 +1,7 @@
 # write-good-NA-code
 The MATLAB code provided in these Example folders is companion code to the paper:
 
-Cahill, Nathan D., "How to Write Good Code - A Primer for Numerical Analysis Students," arXiv preprint (forthcoming).
+Cahill, Nathan D., "How to Write Good Code - A Primer for Numerical Analysis Students," [Link](https://github.com/ndcsma/write-good-NA-code/blob/main/Code_Primer_for_Numerical_Analysis_Students.pdf).
 
 Example_1: Basic bisection script for specific root-finding problem, no documentation\
 Example_2: Basic bisection script for specific root-finding problem, good documentation\
